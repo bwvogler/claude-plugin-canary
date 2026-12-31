@@ -1,0 +1,11 @@
+{
+  "name": "claude-plugin-canary",
+  "owner": { "name": "bwvogler" },
+  "plugins": [
+    {
+      "name": "repo-canary",
+      "source": "./plugin",
+      "description": "Harmless test plugin: its hooks only report that they fired, and which build of the plugin is installed."
+    }
+  ]
+}

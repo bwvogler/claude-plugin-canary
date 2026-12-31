@@ -1,0 +1,5 @@
+{
+  "name": "repo-canary",
+  "description": "Harmless test plugin: its hooks only report that they fired, and which build of the plugin is installed.",
+  "author": { "name": "bwvogler" }
+}
