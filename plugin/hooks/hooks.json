@@ -1,5 +1,5 @@
 {
-  "description": "Canary hooks that only report that they fired",
+  "description": "Canary hooks that only record that they fired",
   "hooks": {
     "SessionStart": [
       {
@@ -7,7 +7,7 @@
           {
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/canary.sh\" SessionStart",
-            "timeout": 10
+            "timeout": 5
           }
         ]
       }
@@ -18,7 +18,7 @@
           {
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/canary.sh\" UserPromptSubmit",
-            "timeout": 10
+            "timeout": 5
           }
         ]
       }
@@ -29,7 +29,7 @@
           {
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/canary.sh\" Stop",
-            "timeout": 10
+            "timeout": 5
           }
         ]
       }
@@ -41,7 +41,7 @@
           {
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/canary.sh\" PreToolUse",
-            "timeout": 10
+            "timeout": 5
           }
         ]
       }
@@ -53,7 +53,7 @@
           {
             "type": "command",
             "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/canary.sh\" PostToolUse",
-            "timeout": 10
+            "timeout": 5
           }
         ]
       }
