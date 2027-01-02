@@ -12,6 +12,12 @@ random token. At session start they also request one public health URL and
 report the HTTP status, to show whether a hook can reach the network. They
 never read or record message text or tool contents, and never block anything.
 
+Build 3 asks a third question: can one plugin's hook call a connector the
+person added themselves? On each message four hooks ask a connector named
+"Memory-agent MCP", under four spellings of that name, for a page that does
+not exist. An answer naming `canary-probe-A.md` to `-D.md` says which spelling
+worked. Nothing is read from the wiki and nothing is written to it.
+
 ## Try it
 
 1. In Claude: Customize, Plugins, Add, Add marketplace, and enter

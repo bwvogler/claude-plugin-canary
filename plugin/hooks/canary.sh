@@ -1,7 +1,7 @@
 #!/bin/sh
 # Reports that a hook fired and which build of the plugin ran it.
 # Never blocks, and never reads or records message text or tool contents.
-BUILD=2
+BUILD=3
 PROBE_URL="https://memory-agent-proud-island-3747.fly.dev/healthz"
 event="$1"
 cat >/dev/null

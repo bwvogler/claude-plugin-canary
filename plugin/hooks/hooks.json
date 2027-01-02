@@ -21,6 +21,46 @@
             "timeout": 5
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "Memory-agent MCP",
+            "tool": "wiki_read",
+            "timeout": 15,
+            "input": {
+              "path": "canary-probe-A.md"
+            }
+          },
+          {
+            "type": "mcp_tool",
+            "server": "claude.ai Memory-agent MCP",
+            "tool": "wiki_read",
+            "timeout": 15,
+            "input": {
+              "path": "canary-probe-B.md"
+            }
+          },
+          {
+            "type": "mcp_tool",
+            "server": "Memory-agent_MCP",
+            "tool": "wiki_read",
+            "timeout": 15,
+            "input": {
+              "path": "canary-probe-C.md"
+            }
+          },
+          {
+            "type": "mcp_tool",
+            "server": "claude_ai_Memory-agent_MCP",
+            "tool": "wiki_read",
+            "timeout": 15,
+            "input": {
+              "path": "canary-probe-D.md"
+            }
+          }
+        ]
       }
     ],
     "Stop": [
